@@ -20,6 +20,12 @@ export const works: TWork[] = [
     link: "https://lachamba-store.vercel.app",
   },
   {
+    img: "/works/sebasois-val-logo.png",
+    title: "Sebasois-Val Yarit Store",
+    info: "Sebasois-Val Yarit ofrece paneles fotovoltaicos, baterías, productos ecológicos y casas plegables, promoviendo el desarrollo sostenible y una producción limpia y ecológica para su negocio y para otros. Apuestan por soluciones innovadoras que reducen el impacto ambiental, impulsan el ahorro energético y facilitan el acceso a tecnologías responsables con el planeta.",
+    link: "https://sebasois-val.vercel.app",
+  },
+  {
     img: "/works/pan-y-chocolate.png",
     title: "Pan y Chocolate",
     info: "Pan y Chocolate POS es una aplicación móvil desarrollada para Android, diseñada para optimizar la gestión de puntos de venta en cafeterías, restaurantes y pequeños comercios. La aplicación ofrece una solución completa para el control de ventas, productos y operaciones diarias, combinando facilidad de uso con un flujo de trabajo seguro y eficiente.",

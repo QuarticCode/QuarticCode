@@ -23,7 +23,7 @@ export const works: TWork[] = [
     img: "/works/sebasois-val-logo.png",
     title: "Sebasois-Val Yarit Store",
     info: "Sebasois-Val Yarit ofrece paneles fotovoltaicos, baterías, productos ecológicos y casas plegables, promoviendo el desarrollo sostenible y una producción limpia y ecológica para su negocio y para otros. Apuestan por soluciones innovadoras que reducen el impacto ambiental, impulsan el ahorro energético y facilitan el acceso a tecnologías responsables con el planeta.",
-    link: "https://sebasois-val.vercel.app",
+    link: "https://sebasoisval.com",
   },
   {
     img: "/works/pan-y-chocolate.png",
